@@ -172,7 +172,7 @@ Accessibility Features: Proper contrast and keyboard navigation
 
 
 ### 👤 Author
-Naznin Jahan Noor
+Prottay Paul
 
-Email: nazninjahannoor@gmail.com
+Email: prottaypaul4949@gmail.com
 
